@@ -34,6 +34,7 @@ nav_order: 2
 | 파일 | 쓰는 절 |
 |---|---|
 | [`화장품판매_50만행.xlsx`](../../assets/download/deep/화장품판매_50만행.xlsx) | 4·5·6절 |
+| [`화장품판매_30만행.xlsx`](../../assets/download/deep/화장품판매_30만행.xlsx) | 4·5·6절 대안. 50만 행 파일로 진행이 어려울 때 씁니다 |
 | [`D1_판매보고서.docx`](../../assets/download/deep/D1_판매보고서.docx) | 3절 |
 | [`D1_판매실적발표.pptx`](../../assets/download/deep/D1_판매실적발표.pptx) | 3절 |
 | [`D1_채널별매출.xlsx`](../../assets/download/deep/D1_채널별매출.xlsx) | 3절 |
