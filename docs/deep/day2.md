@@ -9,6 +9,9 @@ nav_order: 3
 >
 > **오늘 끝나면 남는 것**: 분석 결과 파일 `D2_판매분석.xlsx`, 가져온 스킬 `eli5`, 직접 만든 스킬 `sales-rules`, PowerPoint 사용자 지정 기술 `deck-timing`·`deck-final-check`, 등록한 산출물 고정 스킬 3개, 7절의 `D2_매입대장.xlsx`, OCR 리딩 에이전트 1개
 
+{: .note }
+PowerPoint 발표 자료 스킬 묶음 [`PPT_deck스킬묶음.zip`](../../assets/download/deep/PPT_deck스킬묶음.zip)(23KB)은 4절의 사용자 지정 기술로 올려 쓰는 `deck-*` 스킬 10개와 올리는 방법(`README.md`)을 담았습니다. 이 묶음의 `deck-timing`·`deck-final-check`는 4절 실습 스킬과 이름이 같으므로 4절을 마친 뒤 올립니다.
+
 ---
 
 ## 시간표
